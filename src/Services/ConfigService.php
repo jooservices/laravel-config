@@ -305,12 +305,10 @@ class ConfigService implements ConfigStore
         /** @var list<array{group: string, key: string}> $rows */
         $rows = [];
 
-        foreach (
-            ConfigModel::query()
-                ->orderBy('group')
-                ->orderBy('key')
-                ->get(['group', 'key']) as $record
-        ) {
+        $query = ConfigModel::query();
+        $query->getQuery()->orderBy('group')->orderBy('key');
+
+        foreach ($query->get(['group', 'key']) as $record) {
             $rows[] = [
                 'group' => $this->stringifyScalar($record->group ?? null),
                 'key' => $this->stringifyScalar($record->key ?? null),
@@ -328,12 +326,10 @@ class ConfigService implements ConfigStore
         /** @var list<array{group: string, key: string, value: mixed, type: string}> $rows */
         $rows = [];
 
-        foreach (
-            ConfigModel::query()
-                ->orderBy('group')
-                ->orderBy('key')
-                ->get() as $record
-        ) {
+        $query = ConfigModel::query();
+        $query->getQuery()->orderBy('group')->orderBy('key');
+
+        foreach ($query->get() as $record) {
             $type = $this->stringifyScalar($record->type ?? null);
             $resolvedType = $type === '' ? 'string' : $type;
 
