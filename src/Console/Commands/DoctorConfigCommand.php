@@ -52,7 +52,9 @@ class DoctorConfigCommand extends Command
     protected function checkMongoConnectivity(): bool
     {
         try {
-            ConfigModel::query()->limit(1)->get();
+            $query = ConfigModel::query();
+            $query->getQuery()->limit(1);
+            $query->get();
 
             return true;
         } catch (Throwable) {
