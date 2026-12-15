@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2723cb3aa1f539417a0c6295df3d72ae",
+    "content-hash": "242b111886c65041c28091f71c78e06a",
     "packages": [
         {
             "name": "brick/math",
@@ -8652,7 +8652,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T09:27:29+00:00"
+            "time": "2026-12-04T09:27:29+00:00",
+            "published-time": "2026-12-04T09:28:08+00:00"
         },
         {
             "name": "phpstan/phpstan-phpunit",
