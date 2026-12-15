@@ -44,7 +44,7 @@
         "larastan/larastan": "^3.9",
         "laravel/pint": "^1.27",
         "orchestra/testbench": "^10.0|^11.0",
-        "phpmd/phpmd": "^2.15",
+        "phpmd/phpmd": "^3.0",
         "phpstan/phpstan": "^2.1",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpstan/phpstan-strict-rules": "^2.0",
@@ -77,7 +77,7 @@
         "lint:cs": "php-cs-fixer fix --config=.php-cs-fixer.dist.php --dry-run --diff --sequential",
         "lint:cs:fix": "php-cs-fixer fix --config=.php-cs-fixer.dist.php --sequential",
         "lint:phpstan": "phpstan analyse --memory-limit=512M",
-        "lint:phpmd": "@php -d error_reporting=24575 vendor/bin/phpmd src,tests text phpmd.xml",
+        "lint:phpmd": "@php -d error_reporting=24575 vendor/bin/phpmd analyze src tests --format text --ruleset phpmd.xml",
         "lint:phpcs": "phpcs --standard=phpcs.xml",
         "lint": [
             "@lint:pint",
