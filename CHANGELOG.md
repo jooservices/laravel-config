@@ -6,6 +6,10 @@ versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Security
+
+- Update the development lockfile to clear 32 Composer security advisories in `egulias/email-validator`, `guzzlehttp/guzzle`, `league/commonmark`, `nesbot/carbon`, `symfony/error-handler`, `symfony/http-foundation`, `symfony/http-kernel`, `symfony/mailer`, `symfony/mime`, `symfony/routing`. Package constraints are unchanged.
+
 ## [4.0.0] - 2026-09-06
 
 JOOservices adopt + major rebuild for Laravel 12/13. Treat upgrades from `1.x`
