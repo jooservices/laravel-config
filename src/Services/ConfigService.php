@@ -67,6 +67,11 @@ class ConfigService implements ConfigStore
         );
     }
 
+    /**
+     * Typed getter matches the public ConfigStore contract.
+     *
+     * @SuppressWarnings("PHPMD.BooleanGetMethodName")
+     */
     public function getBool(string $path, ?bool $default = null): ?bool
     {
         return $this->typedGet($path, $default, static fn(mixed $value): ?bool => is_bool($value) ? $value : null);

@@ -16,6 +16,11 @@ interface ConfigStore
 
     public function getFloat(string $path, ?float $default = null): ?float;
 
+    /**
+     * Typed getter matches the public getString/getInt API.
+     *
+     * @SuppressWarnings("PHPMD.BooleanGetMethodName")
+     */
     public function getBool(string $path, ?bool $default = null): ?bool;
 
     /**
